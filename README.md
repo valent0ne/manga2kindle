@@ -1,5 +1,10 @@
 # manga2kindle
 
+> [!WARNING]
+> **This repository is archived and superseded by [`tessera`](https://github.com/valent0ne/tessera).**
+>
+> All ongoing development has moved to **`https://github.com/valent0ne/tessera`**, which expands `manga2kindle` into a general-purpose, panel-aware comic & manga processing CLI supporting both B&W manga and full-color Western comics, multi-device target profiles (Kindle E-Ink, Kindle Colorsoft/App, iPad, iPhone, Android, Apple Books), and pluggable exporters (`kfx`, `cbz`, `cbz-panels`, `epub`).
+
 Cross-platform headless CLI for converting `.cbz`, `.cbr`, and image folders into native **`PDOC`-tagged `.kfx`** files with **Guided View** (double-tap panel-by-panel zoom) for Kindle E-Ink devices.
 
 ## Features
