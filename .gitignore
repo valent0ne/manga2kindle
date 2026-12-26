@@ -241,3 +241,5 @@ data/
 .superpowers/
 .worktrees/
 
+docs/specs/
+docs/plans/
