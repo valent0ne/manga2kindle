@@ -1,4 +1,4 @@
-# manga2kindle
+# 📖 manga2kindle
 
 Cross-platform headless CLI for converting `.cbz`, `.cbr`, and image folders into native **`PDOC`-tagged `.kfx`** files with **Guided View** (double-tap panel-by-panel zoom) for Kindle E-Ink devices.
 
